@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+
+# IntelliJ
+out/
+
+# ----------------------------------------------------------------------
+# Volatile Dateien die nicht ins Repository gehören
+# ----------------------------------------------------------------------
+/*.xqy
+/*.png
+
+# /Tickets/my-ticket.md
+/Tickets/ToDo.md
+/Tickets/*.png

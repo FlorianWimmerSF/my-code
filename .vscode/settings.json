@@ -1,0 +1,31 @@
+{
+	"workbench.startupEditor": "readme",
+
+	 // Exclude from Workspace
+	"files.exclude": {},
+
+	// Exclude files from watching (file handles use about 10 KB of RAM per file in the workspace)
+	"files.watcherExclude": {},
+
+	"search.exclude": {},
+
+	"redhat.telemetry.enabled": false,
+
+	"files.trimTrailingWhitespace": true,
+	"[markdown]": {
+		// Markdown syntax allows line breaks with two spaces at the end of a line
+		"files.trimTrailingWhitespace": false
+	},
+
+	// This feature suggests every word in the file for completion (Ctrl + Space), making code completion unusable.
+	"editor.wordBasedSuggestions": "off",
+
+	"github.copilot.chat.commitMessageGeneration.instructions": [
+		{ "file": "../my-code/Tickets/my-ticket.md" },
+		{ "text": "Start every commit message with: SFPORTAL-? or SFX-?:" },
+		{ "text": "Write ALL commit messages in English" },
+		{ "text": "Keep subject line ≤ 50 characters" },
+		{ "text": "Use imperative present tense (e.g., 'Add', 'Fix', 'Update')" },
+	],
+
+}
